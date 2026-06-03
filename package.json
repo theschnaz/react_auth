@@ -6,7 +6,7 @@
   "main": "src/index.tsx",
   "dependencies": {
     "history": "4.9.0",
-    "js-cookie": "2.2.0",
+    "js-cookie": "3.0.7",
     "react": "16.8.4",
     "react-dom": "16.8.4",
     "react-router": "5.0.0",
